@@ -889,6 +889,25 @@ December 2 -- 4, 2022, *Speaker*
 
 </div>
 
+<!------------------------------------------------------------------>
+<div class="activity">
+
+<div class="activity-title">
+
+**Seminari di Algebra e Geometria**
+
+</div>
+
+<div class="activity-info">
+
+<a href="https://www.mat.uniroma1.it/it/calendario-notiziario-scientifico"> Website</a>
+
+
+
+</div>
+
+</div>
+
 
 
 
