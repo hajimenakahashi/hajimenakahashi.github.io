@@ -78,7 +78,7 @@ November 20, 2026 -- February 11, 2027 <br>
 <div class="activity-info">
 
 Roma Tre University, Rome, Italy<br>
-December 17-- 18, 2026 <br>
+December 17 -- 18, 2026 <br>
 <a href="https://amosturchet.github.io/alggeo26.html"> Website</a>
 
 </div>
@@ -107,7 +107,7 @@ December 17-- 18, 2026 <br>
 <div class="activity-info">
 
 ICTP, Trieste, Italy<br>
-February 15-- 26, 2026 <br>
+February 15 -- 26, 2026 <br>
 <a href="https://indico.ictp.it/event/11413"> Website</a>
 
 </div>
