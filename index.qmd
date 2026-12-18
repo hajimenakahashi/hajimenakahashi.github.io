@@ -66,27 +66,6 @@ November 20, 2026 -- February 11, 2027 <br>
 
 
 
-<!------------------------------------------------------------------>
-<div class="activity">
-
-<div class="activity-title">
-
-**Winter Meeting in Algebra and Geometry 2026**
-
-</div>
-
-<div class="activity-info">
-
-Roma Tre University, Rome, Italy<br>
-December 17 -- 18, 2026 <br>
-<a href="https://amosturchet.github.io/alggeo26.html"> Website</a>
-
-</div>
-
-</div>
-
-
-
 
 
 <details>
